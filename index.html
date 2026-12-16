@@ -1,1 +1,293 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Nori Edit | Fashion & Lifestyle</title>
+<meta name="description" content="Discover curated fashion, beauty and accessories at The Nori Edit.">
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream:#faf7f2;
+  --rose:#ead5d1;
+  --brown:#654c45;
+  --gold:#b69a76;
+  --ink:#413631;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+body {
+  background:var(--cream);
+  color:var(--ink);
+  font-family:'DM Sans',sans-serif;
+}
+.topbar {
+  background:var(--brown);
+  color:white;
+  text-align:center;
+  padding:10px;
+  font-size:11px;
+  letter-spacing:2px;
+}
+header {
+  text-align:center;
+  padding:26px 15px 18px;
+}
+.logo {
+  font-family:'Great Vibes',cursive;
+  font-size:clamp(42px,9vw,66px);
+  color:var(--brown);
+}
+.tagline {
+  font-size:10px;
+  letter-spacing:3px;
+  margin-top:5px;
+  color:var(--gold);
+}
+nav {
+  display:flex;
+  justify-content:center;
+  gap:24px;
+  flex-wrap:wrap;
+  padding:15px 10px;
+  border-top:1px solid #eee4dc;
+  border-bottom:1px solid #eee4dc;
+}
+nav a {
+  text-decoration:none;
+  color:var(--brown);
+  font-size:11px;
+  letter-spacing:1px;
+}
+.hero {
+  margin:24px auto;
+  width:92%;
+  min-height:370px;
+  background:linear-gradient(120deg,#e8d5d0,#f5eae2,#d8c4b3);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:35px 20px;
+}
+.hero h1 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(32px,7vw,48px);
+  font-weight:400;
+  color:#5e4841;
+}
+.hero p {
+  margin:16px 0 25px;
+  font-size:13px;
+  letter-spacing:1px;
+  line-height:1.8;
+}
+.btn {
+  display:inline-block;
+  background:var(--brown);
+  color:white;
+  text-decoration:none;
+  padding:14px 27px;
+  font-size:11px;
+  letter-spacing:2px;
+}
+section {padding:38px 5%}
+.heading {
+  text-align:center;
+  font-family:'Playfair Display',serif;
+  font-size:29px;
+  font-weight:400;
+  color:var(--brown);
+}
+.subheading {
+  text-align:center;
+  font-size:11px;
+  color:#987e71;
+  margin:10px 0 27px;
+  letter-spacing:1px;
+}
+.categories {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+}
+.category {
+  background:#eee3dc;
+  min-height:145px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:12px;
+  text-decoration:none;
+  color:var(--brown);
+}
+.category h3 {
+  font-family:'Playfair Display',serif;
+  font-weight:400;
+  font-size:19px;
+}
+.category span {
+  display:block;
+  font-size:9px;
+  margin-top:9px;
+  letter-spacing:1px;
+}
+.products {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px;
+}
+.product {
+  background:white;
+  padding-bottom:15px;
+  text-align:center;
+}
+.product img {
+  width:100%;
+  aspect-ratio:4/5;
+  object-fit:cover;
+  background:#eee6df;
+}
+.product h3 {
+  font-family:'Playfair Display',serif;
+  font-weight:400;
+  font-size:16px;
+  margin:12px 5px 5px;
+}
+.product p {
+  font-size:12px;
+  color:#927565;
+}
+.product a {
+  display:inline-block;
+  margin-top:12px;
+  padding:9px 15px;
+  border:1px solid var(--brown);
+  color:var(--brown);
+  text-decoration:none;
+  font-size:10px;
+  letter-spacing:1px;
+}
+.about {
+  background:#efe3de;
+  text-align:center;
+  padding:45px 10%;
+}
+.about p {
+  font-size:13px;
+  line-height:2;
+  color:#725c53;
+  margin-top:15px;
+}
+footer {
+  background:var(--brown);
+  color:white;
+  text-align:center;
+  padding:35px 15px;
+}
+footer .logo {color:white;font-size:42px}
+footer p {font-size:11px;margin:12px 0;line-height:2}
+footer a {color:white}
+@media(max-width:420px) {
+  .categories {grid-template-columns:1fr}
+  .category {min-height:95px}
+  nav {gap:14px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+A LITTLE ELEGANCE IN EVERY DETAIL ♡
+</div>
+
+<header>
+  <div class="logo">The Nori Edit</div>
+  <div class="tagline">BEAUTY • CLOTHING • ACCESSORIES</div>
+</header>
+
+<nav>
+  <a href="#home">HOME</a>
+  <a href="#categories">CATEGORIES</a>
+  <a href="#shop">SHOP</a>
+  <a href="#about">ABOUT</a>
+</nav>
+
+<div class="hero" id="home">
+  <div>
+    <h1>Discover Your<br>Everyday Elegance</h1>
+    <p>Thoughtfully selected fashion, beauty<br>and little luxuries.</p>
+    <a class="btn" href="#shop">EXPLORE THE EDIT</a>
+  </div>
+</div>
+
+<section id="categories">
+  <h2 class="heading">Explore Our World</h2>
+  <p class="subheading">A LITTLE SOMETHING FOR EVERY YOU</p>
+
+  <div class="categories">
+    <a class="category" href="#shop">
+      <div><h3>Clothing</h3><span>EFFORTLESS STYLE</span></div>
+    </a>
+    <a class="category" href="#shop">
+      <div><h3>Beauty</h3><span>EVERYDAY GLOW</span></div>
+    </a>
+    <a class="category" href="#shop">
+      <div><h3>Accessories</h3><span>FINISHING TOUCHES</span></div>
+    </a>
+  </div>
+</section>
+
+<section id="shop">
+  <h2 class="heading">The Latest Edit</h2>
+  <p class="subheading">YOUR NEXT FAVOURITE FINDS</p>
+
+  <div class="products">
+
+    <!-- Add products here when selected -->
+
+    <div class="product">
+      <img src="https://placehold.co/500x625/eee3dc/654c45?text=Coming+Soon" alt="Coming soon">
+      <h3>Something Lovely</h3>
+      <p>Coming soon</p>
+      <a href="https://www.instagram.com/thenoriedit.pk/">DISCOVER MORE</a>
+    </div>
+
+    <div class="product">
+      <img src="https://placehold.co/500x625/eee3dc/654c45?text=Coming+Soon" alt="Coming soon">
+      <h3>Something Special</h3>
+      <p>Coming soon</p>
+      <a href="https://www.instagram.com/thenoriedit.pk/">DISCOVER MORE</a>
+    </div>
+
+  </div>
+</section>
+
+<div class="about" id="about">
+  <h2 class="heading">A Note From Us</h2>
+  <p>
+    Welcome to The Nori Edit — your little corner
+    for beautiful finds, effortless fashion and
+    everyday elegance. We believe style lives in
+    the little details.
+  </p>
+</div>
+
+<footer>
+  <div class="logo">The Nori Edit</div>
+  <p>BEAUTY • CLOTHING • ACCESSORIES</p>
+  <p>Curated just for you ♡</p>
+  <p>
+    <a href="https://www.instagram.com/thenoriedit.pk/">
+      FOLLOW US ON INSTAGRAM
+    </a>
+  </p>
+  <p>© 2026 THE NORI EDIT. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
