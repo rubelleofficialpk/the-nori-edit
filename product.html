@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Nori Edit | Product</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#faf7f2;color:#413631;font-family:'DM Sans',sans-serif}
+header{text-align:center;padding:25px}
+.logo{font-family:'Great Vibes',cursive;font-size:48px;color:#654c45}
+.back{display:block;text-align:center;margin:10px;color:#654c45;text-decoration:none;font-size:12px}
+.container{max-width:650px;margin:20px auto;padding:20px}
+.gallery{display:flex;overflow-x:auto;gap:12px;scroll-snap-type:x mandatory}
+.gallery img{width:100%;flex:0 0 100%;aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start;background:#eee}
+.hint{text-align:center;color:#987b70;font-size:12px;margin:12px}
+h1{text-align:center;font-family:'Playfair Display',serif;font-weight:400;font-size:29px;margin:25px 0 12px}
+.price{text-align:center;color:#987b70;font-size:18px;margin-bottom:18px}
+.details{text-align:center;line-height:2;font-size:14px}
+.order{display:block;text-align:center;background:#654c45;color:white;text-decoration:none;padding:16px;margin:25px auto;max-width:300px;font-size:12px;letter-spacing:2px}
+footer{text-align:center;padding:25px;color:#987b70;font-size:11px}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">The Nori Edit</div>
+</header>
+
+<a class="back" href="index.html">← BACK TO THE SHOP</a>
+
+<main class="container">
+  <div class="gallery" id="gallery"></div>
+  <p class="hint">Swipe to view more photos →</p>
+
+  <h1 id="name"></h1>
+  <p class="price" id="price"></p>
+  <div class="details" id="details"></div>
+
+  <a class="order" id="order" href="https://www.instagram.com/thenoriedit.pk/" target="_blank">
+    ORDER VIA INSTAGRAM
+  </a>
+</main>
+
+<footer>
+  THE NORI EDIT ♡<br>
+  A LITTLE ELEGANCE IN EVERY DETAIL
+</footer>
+
+<script>
+const products = {
+  veloura: {
+    name: "VELOURA — Plain PU Leather Shoulder Bag",
+    price: "Rs. 1,499",
+    details: "Maroon • Black • White<br>Plain Design • PU Leather<br>Free Nationwide Delivery ♡",
+    images: [
+      "maroon-shoulder-bag-1.jpg",
+      "maroon-shoulder-bag-2.jpg",
+      "black-1.jpg",
+      "white-1.jpg",
+      "white-2.jpg"
+    ]
+  },
+
+  mint: {
+    name: "Mint Wave Shoulder Bag",
+    price: "Rs. 1,799",
+    details: "Soft Mint Green • Adjustable Strap<br>Elegant Flap Design<br>Delivery Charges Included ♡",
+    images: [
+      "mint-wave-shoulder-bag.jpg",
+      "mint-wave-shoulder-bag-detail.jpg"
+    ]
+  },
+
+  celeste: {
+    name: "The Celeste Bag",
+    price: "Rs. 2,999",
+    details: "Elegant • Minimal • Timeless<br>Available exclusively in White ♡<br>Delivery Charges Included",
+    images: [
+      "the-celeste-bag.jpg"
+    ]
+  }
+};
+
+const item = new URLSearchParams(window.location.search).get("item");
+const product = products[item];
+
+if (product) {
+  document.title = product.name + " | The Nori Edit";
+  document.getElementById("name").textContent = product.name;
+  document.getElementById("price").textContent = product.price;
+  document.getElementById("details").innerHTML = product.details;
+
+  document.getElementById("gallery").innerHTML =
+    product.images.map(src =>
+      `<img src="${src}" alt="${product.name}">`
+    ).join("");
+} else {
+  document.querySelector(".container").innerHTML =
+    "<h1>Product not found</h1><p style='text-align:center'>Please return to our shop.</p>";
+}
+</script>
+
+</body>
+</html>
