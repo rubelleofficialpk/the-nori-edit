@@ -1,386 +1,207 @@
+ 
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Nori Edit | Fashion & Lifestyle</title>
-<meta name="description" content="Discover curated fashion, beauty and accessories at The Nori Edit.">
+<meta name="description" content="Discover fashion, bags, beauty and accessories at The Nori Edit.">
 
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 
 <style>
-:root {
+:root{
   --cream:#faf7f2;
   --rose:#ead5d1;
   --brown:#654c45;
   --gold:#b69a76;
   --ink:#413631;
 }
-* {box-sizing:border-box;margin:0;padding:0}
-body {
-  background:var(--cream);
-  color:var(--ink);
-  font-family:'DM Sans',sans-serif;
-}
-.topbar {
-  background:var(--brown);
-  color:white;
-  text-align:center;
-  padding:10px;
-  font-size:11px;
-  letter-spacing:2px;
-}
-header {
-  text-align:center;
-  padding:26px 15px 18px;
-}
-.logo {
-  font-family:'Great Vibes',cursive;
-  font-size:clamp(42px,9vw,66px);
-  color:var(--brown);
-}
-.tagline {
-  font-size:10px;
-  letter-spacing:3px;
-  margin-top:5px;
-  color:var(--gold);
-}
-nav {
-  display:flex;
-  justify-content:center;
-  gap:24px;
-  flex-wrap:wrap;
-  padding:15px 10px;
-  border-top:1px solid #eee4dc;
-  border-bottom:1px solid #eee4dc;
-}
-nav a {
-  text-decoration:none;
-  color:var(--brown);
-  font-size:11px;
-  letter-spacing:1px;
-}
-.hero {
-  margin:24px auto;
-  width:92%;
-  min-height:370px;
-  background:linear-gradient(120deg,#e8d5d0,#f5eae2,#d8c4b3);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  padding:35px 20px;
-}
-.hero h1 {
-  font-family:'Playfair Display',serif;
-  font-size:clamp(32px,7vw,48px);
-  font-weight:400;
-  color:#5e4841;
-}
-.hero p {
-  margin:16px 0 25px;
-  font-size:13px;
-  letter-spacing:1px;
-  line-height:1.8;
-}
-.btn {
-  display:inline-block;
-  background:var(--brown);
-  color:white;
-  text-decoration:none;
-  padding:14px 27px;
-  font-size:11px;
-  letter-spacing:2px;
-}
-section {padding:38px 5%}
-.heading {
-  text-align:center;
-  font-family:'Playfair Display',serif;
-  font-size:29px;
-  font-weight:400;
-  color:var(--brown);
-}
-.subheading {
-  text-align:center;
-  font-size:11px;
-  color:#987e71;
-  margin:10px 0 27px;
-  letter-spacing:1px;
-}
-.categories {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:12px;
-}
-.category {
-  background:#eee3dc;
-  min-height:145px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  padding:12px;
-  text-decoration:none;
-  color:var(--brown);
-}
-.category h3 {
-  font-family:'Playfair Display',serif;
-  font-weight:400;
-  font-size:19px;
-}
-.category span {
-  display:block;
-  font-size:9px;
-  margin-top:9px;
-  letter-spacing:1px;
-}
-.products {
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:16px;
-}
-.product {
-  background:white;
-  padding-bottom:15px;
-  text-align:center;
-}
-.product img {
-  width:100%;
-  aspect-ratio:4/5;
-  object-fit:cover;
-  background:#eee6df;
-}
-.product h3 {
-  font-family:'Playfair Display',serif;
-  font-weight:400;
-  font-size:16px;
-  margin:12px 5px 5px;
-}
-.product p {
-  font-size:12px;
-  color:#927565;
-}
-.product a {
-  display:inline-block;
-  margin-top:12px;
-  padding:9px 15px;
-  border:1px solid var(--brown);
-  color:var(--brown);
-  text-decoration:none;
-  font-size:10px;
-  letter-spacing:1px;
-}
-.about {
-  background:#efe3de;
-  text-align:center;
-  padding:45px 10%;
-}
-.about p {
-  font-size:13px;
-  line-height:2;
-  color:#725c53;
-  margin-top:15px;
-}
-footer {
-  background:var(--brown);
-  color:white;
-  text-align:center;
-  padding:35px 15px;
-}
-footer .logo {color:white;font-size:42px}
-footer p {font-size:11px;margin:12px 0;line-height:2}
-footer a {color:white}
-@media(max-width:420px) {
-  .categories {grid-template-columns:1fr}
-  .category {min-height:95px}
-  nav {gap:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}
+.topbar{background:var(--brown);color:white;text-align:center;padding:10px;font-size:10px;letter-spacing:2px}
+header{text-align:center;padding:25px 15px 18px}
+.logo{font-family:'Great Vibes',cursive;font-size:clamp(44px,9vw,66px);color:var(--brown)}
+.tagline{font-size:10px;letter-spacing:3px;margin-top:5px;color:var(--gold)}
+nav{position:sticky;top:0;z-index:10;display:flex;justify-content:center;gap:25px;flex-wrap:wrap;padding:15px 8px;background:var(--cream);border-top:1px solid #eee4dc;border-bottom:1px solid #eee4dc}
+nav a{color:var(--brown);text-decoration:none;font-size:10px;letter-spacing:1px}
+.hero{margin:25px auto;width:92%;min-height:390px;background:linear-gradient(120deg,#e8d5d0,#f5eae2,#d8c4b3);display:flex;align-items:center;justify-content:center;text-align:center;padding:35px 20px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(34px,7vw,49px);font-weight:400;color:#5e4841}
+.hero p{margin:17px 0 25px;font-size:13px;letter-spacing:1px;line-height:1.9}
+.btn{display:inline-block;background:var(--brown);color:white;text-decoration:none;padding:14px 27px;font-size:10px;letter-spacing:2px}
+section{padding:45px 5%}
+.heading{text-align:center;font-family:'Playfair Display',serif;font-size:29px;font-weight:400;color:var(--brown)}
+.subheading{text-align:center;font-size:10px;color:#987e71;margin:9px 0 28px;letter-spacing:1.5px}
+.collections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.collection{min-height:145px;background:#eee3dc;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;text-decoration:none;color:var(--brown);padding:15px}
+.collection h3{font-family:'Playfair Display',serif;font-weight:400;font-size:19px}
+.collection p{font-size:9px;letter-spacing:1px;margin-top:8px}
+.collection:hover{background:#e8d8d0}
+.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.product{background:white;padding-bottom:18px;text-align:center;min-width:0}
+.gallery{display:flex;overflow-x:auto;gap:7px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.gallery img{flex:0 0 100%;width:100%;aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start;background:#eee6df}
+.product h3{font-family:'Playfair Display',serif;font-weight:400;font-size:16px;margin:13px 7px 6px}
+.price{font-size:13px;color:#927565;margin-bottom:6px}
+.product p{font-size:11px;color:#927565;line-height:1.8;padding:0 7px}
+.product-links{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:14px}
+.product-links a{display:inline-block;width:80%;max-width:180px;padding:10px 8px;border:1px solid var(--brown);color:var(--brown);text-decoration:none;font-size:10px;letter-spacing:1px}
+.product-links a.primary{background:var(--brown);color:white}
+.section-note{text-align:center;font-size:12px;color:#927565;line-height:1.8;margin-top:20px}
+.coming{background:#efe5df;padding:35px 20px;text-align:center;margin-top:20px}
+.coming h3{font-family:'Playfair Display',serif;font-weight:400;color:var(--brown);font-size:22px}
+.coming p{font-size:12px;color:#927565;margin-top:10px;line-height:1.8}
+.about{background:#efe3de;text-align:center;padding:45px 10%}
+.about p{font-size:13px;line-height:2;color:#725c53;margin-top:15px}
+footer{background:var(--brown);color:white;text-align:center;padding:35px 15px}
+footer .logo{color:white;font-size:42px}
+footer p{font-size:11px;margin:12px 0;line-height:2}
+footer a{color:white}
+@media(max-width:420px){
+  nav{gap:15px}
+  .products{gap:10px}
+  .product h3{font-size:14px}
+  .product-links a{width:90%}
 }
 </style>
 </head>
 
 <body>
 
-<div class="topbar">
-A LITTLE ELEGANCE IN EVERY DETAIL ♡
-</div>
+<div class="topbar">A LITTLE ELEGANCE IN EVERY DETAIL ♡</div>
 
-<header>
+<header id="home">
   <div class="logo">The Nori Edit</div>
   <div class="tagline">BEAUTY • CLOTHING • ACCESSORIES</div>
 </header>
 
 <nav>
   <a href="#home">HOME</a>
-  <a href="#categories">CATEGORIES</a>
   <a href="#shop">SHOP</a>
+  <a href="#collections">COLLECTIONS</a>
   <a href="#about">ABOUT</a>
 </nav>
 
-<div class="hero" id="home">
+<div class="hero">
   <div>
-    <h1>Discover Your<br>Everyday Elegance</h1>
+    <h1>A Little Luxury,<br>Every Day.</h1>
     <p>Thoughtfully selected fashion, beauty<br>and little luxuries.</p>
-    <a class="btn" href="#shop">EXPLORE THE EDIT</a>
+    <a class="btn" href="#collections">EXPLORE COLLECTIONS</a>
   </div>
 </div>
 
-<section id="categories">
-  <h2 class="heading">Explore Our World</h2>
-  <p class="subheading">A LITTLE SOMETHING FOR EVERY YOU</p>
+<section id="collections">
+  <h2 class="heading">Shop by Collection</h2>
+  <p class="subheading">FIND YOUR NEXT FAVOURITE</p>
 
-  <div class="categories">
-    <a class="category" href="#shop">
-      <div><h3>Clothing</h3><span>EFFORTLESS STYLE</span></div>
+  <div class="collections">
+    <a class="collection" href="#affordable">
+      <h3>Affordable Bags</h3>
+      <p>EVERYDAY FAVOURITES</p>
     </a>
-    <a class="category" href="#shop">
-      <div><h3>Beauty</h3><span>EVERYDAY GLOW</span></div>
+    <a class="collection" href="#premium">
+      <h3>Premium Collection</h3>
+      <p>TIMELESS ELEGANCE</p>
     </a>
-    <a class="category" href="#shop">
-      <div><h3>Accessories</h3><span>FINISHING TOUCHES</span></div>
+    <a class="collection" href="#clothing">
+      <h3>Clothing</h3>
+      <p>EFFORTLESS STYLE</p>
+    </a>
+    <a class="collection" href="#beauty">
+      <h3>Beauty & Accessories</h3>
+      <p>THE FINISHING TOUCH</p>
     </a>
   </div>
 </section>
 
 <section id="shop">
   <h2 class="heading">The Latest Edit</h2>
-  <p class="subheading">YOUR NEXT FAVOURITE FINDS</p>
+  <p class="subheading">A LITTLE SOMETHING FOR EVERY YOU</p>
 
-  <div class="products">
+  <section id="affordable" style="padding:15px 0 35px">
+    <h2 class="heading">Affordable Bags</h2>
+    <p class="subheading">BEAUTIFUL FINDS, EVERYDAY PRICES</p>
 
-    
-    <!-- The Nori Edit - First Product -->
+    <div class="products">
 
-    
-<!-- VELOURA PRODUCT -->
+      <div class="product">
+        <div class="gallery">
+          <img src="maroon-shoulder-bag-1.jpg" alt="Veloura maroon bag">
+          <img src="maroon-shoulder-bag-2.jpg" alt="Veloura bag detail">
+          <img src="black-1.jpg" alt="Veloura black bag">
+          <img src="white-1.jpg" alt="Veloura white bag">
+          <img src="white-2.jpg" alt="Veloura white bag detail">
+        </div>
+        <p style="margin-top:8px">Swipe to explore colours →</p>
+        <h3>VELOURA — Plain PU Leather Shoulder Bag</h3>
+        <div class="price">Rs. 1,499</div>
+        <p>Maroon • Black • White</p>
+        <p>Plain design • PU Leather</p>
+        <p>Free Nationwide Delivery ♡</p>
+        <div class="product-links">
+          <a class="primary" href="product.html?item=veloura" target="_blank">VIEW PRODUCT</a>
+          <a href="https://www.instagram.com/thenoriedit.pk/" target="_blank">ORDER NOW</a>
+        </div>
+      </div>
 
-<div class="product">
+      <div class="product">
+        <div class="gallery">
+          <img src="mint-wave-shoulder-bag.jpg" alt="Mint Wave Shoulder Bag">
+          <img src="mint-wave-shoulder-bag-detail.jpg" alt="Mint Wave bag detail">
+        </div>
+        <p style="margin-top:8px">Swipe to explore →</p>
+        <h3>Mint Wave Shoulder Bag</h3>
+        <div class="price">Rs. 1,799</div>
+        <p>Soft Mint Green</p>
+        <p>Adjustable Strap • Elegant Flap Design</p>
+        <p>Delivery Charges Included ♡</p>
+        <div class="product-links">
+          <a class="primary" href="product.html?item=mint" target="_blank">VIEW PRODUCT</a>
+          <a href="https://www.instagram.com/thenoriedit.pk/" target="_blank">ORDER NOW</a>
+        </div>
+      </div>
 
-  <div class="product-gallery"
-       style="display:flex; overflow-x:auto; gap:8px; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch;">
+    </div>
+  </section>
 
-    <img src="maroon-shoulder-bag-1.jpg"
-         alt="Veloura maroon bag"
-         style="flex:0 0 100%; width:100%; scroll-snap-align:start;">
+  <section id="premium" style="padding:25px 0 35px">
+    <h2 class="heading">Premium Collection</h2>
+    <p class="subheading">A TOUCH OF SOMETHING SPECIAL</p>
 
-    <img src="maroon-shoulder-bag-2.jpg"
-         alt="Veloura maroon bag detail"
-         style="flex:0 0 100%; width:100%; scroll-snap-align:start;">
+    <div class="products">
+      <div class="product">
+        <div class="gallery">
+          <img src="the-celeste-bag.jpg" alt="The Celeste Bag in White">
+        </div>
+        <h3>The Celeste Bag</h3>
+        <div class="price">Rs. 2,999</div>
+        <p>Elegant • Minimal • Timeless</p>
+        <p>Available exclusively in White ♡</p>
+        <p>Delivery Charges Included</p>
+        <div class="product-links">
+          <a class="primary" href="product.html?item=celeste" target="_blank">VIEW PRODUCT</a>
+          <a href="https://www.instagram.com/thenoriedit.pk/" target="_blank">ORDER NOW</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <img src="black-1.jpg"
-         alt="Veloura black bag"
-         style="flex:0 0 100%; width:100%; scroll-snap-align:start;">
+  <section id="clothing" style="padding:25px 0">
+    <div class="coming">
+      <h3>Clothing</h3>
+      <p>Our clothing edit is coming soon.<br>Stay tuned for effortless everyday style ♡</p>
+    </div>
+  </section>
 
-    <img src="white-1.jpg"
-         alt="Veloura white bag"
-         style="flex:0 0 100%; width:100%; scroll-snap-align:start;">
+  <section id="beauty" style="padding:15px 0">
+    <div class="coming">
+      <h3>Beauty & Accessories</h3>
+      <p>Little luxuries and finishing touches.<br>New finds coming soon ♡</p>
+    </div>
+  </section>
+</section>
 
-    <img src="white-2.jpg"
-         alt="Veloura white bag detail"
-         style="flex:0 0 100%; width:100%; scroll-snap-align:start;">
-
-  </div>
-
-  <p style="font-size:12px; color:#987b70;">
-    Swipe to explore all colours →
-  </p>
-
-  <h3>VELOURA — Plain PU Leather Shoulder Bag</h3>
-
-  <p>Rs. 1,499</p>
-
-  <p>Maroon • Black • White</p>
-
-  <p>Plain design • PU Leather</p>
-
-  <p style="color:#987b70;">Free Nationwide Delivery ♡</p>
-
-  
-
-  <p style="font-size:13px; color:#987b70;">
-    Available in three elegant shades. DM us your preferred colour to order.
-  </p>
-
-  <a href="https://www.instagram.com/thenoriedit.pk/" target="_blank">
-  ORDER NOW
-</a>
-
-<a href="product.html?item=veloura" target="_blank">
-  VIEW PRODUCT
-</a>
-
-</div>
-
-<!-- The Nori Edit - Mint Wave Shoulder Bag -->
-
-<div class="product">
-
-  <div class="product-gallery"
-       style="display:flex; overflow-x:auto; gap:8px; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch;">
-
-    <img src="mint-wave-shoulder-bag.jpg"
-         alt="Mint Wave Shoulder Bag"
-         style="flex:0 0 100%; width:100%; scroll-snap-align:start; border-radius:12px;">
-
-    <img src="mint-wave-shoulder-bag-detail.jpg"
-         alt="Mint Wave Shoulder Bag product details"
-         style="flex:0 0 100%; width:100%; scroll-snap-align:start; border-radius:12px;">
-
-  </div>
-
-  <h3>Mint Wave Shoulder Bag</h3>
-
-  <p>Rs. 1,799</p>
-
-  <p>Soft Mint Green • Adjustable Strap • Elegant Flap Design</p>
-
-  <p>Delivery Charges Included ♡</p>
-
-<a href="https://www.instagram.com/thenoriedit.pk/" target="_blank">
-  ORDER NOW
-</a>
-
-<a href="product.html?item=mint" target="_blank">
-  VIEW PRODUCT
-</a>
-
-</div>
-
-<!-- THE NORI EDIT - PREMIUM COLLECTION -->
-
-<div class="product">
-
-  <div class="product-gallery"
-       style="display:flex; overflow-x:auto; gap:10px; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch;">
-
-    <!-- Product Image -->
-    <img src="the-celeste-bag.jpg"
-         alt="The Celeste Bag in White"
-         style="flex:0 0 100%; width:100%; scroll-snap-align:start; border-radius:12px;">
-
-
-
-  </div>
-
-  <h3>The Celeste Bag</h3>
-
-  <p>Rs. 2,999</p>
-
-  <p>Elegant • Minimal • Timeless</p>
-
-  <p>Available exclusively in White ♡</p>
-
-  <p>Delivery Charges Included</p>
-<a href="https://www.instagram.com/thenoriedit.pk/" target="_blank">
-  ORDER NOW
-</a>
-
-<a href="product.html?item=celeste" target="_blank">
-  VIEW PRODUCT
-</a>
-  
-</div>
-
-  </div>
 <div class="about" id="about">
   <h2 class="heading">A Note From Us</h2>
   <p>
@@ -395,13 +216,9 @@ A LITTLE ELEGANCE IN EVERY DETAIL ♡
   <div class="logo">The Nori Edit</div>
   <p>BEAUTY • CLOTHING • ACCESSORIES</p>
   <p>Curated just for you ♡</p>
-  <p>
-    <a href="https://www.instagram.com/thenoriedit.pk/">
-      FOLLOW US ON INSTAGRAM
-    </a>
-  </p>
+  <p><a href="https://www.instagram.com/thenoriedit.pk/" target="_blank">FOLLOW US ON INSTAGRAM</a></p>
   <p>© 2026 THE NORI EDIT. All rights reserved.</p>
 </footer>
 
 </body>
-  </html>
+</html>
