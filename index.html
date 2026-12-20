@@ -112,6 +112,120 @@ footer a{color:white}
       <h3>Beauty & Accessories</h3>
       <p>THE FINISHING TOUCH</p>
     </a>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Nori Edit | Fashion & Lifestyle</title>
+<meta name="description" content="Discover fashion, bags, beauty and accessories at The Nori Edit.">
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --cream:#faf7f2;
+  --rose:#ead5d1;
+  --brown:#654c45;
+  --gold:#b69a76;
+  --ink:#413631;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}
+.topbar{background:var(--brown);color:white;text-align:center;padding:10px;font-size:10px;letter-spacing:2px}
+header{text-align:center;padding:25px 15px 18px}
+.logo{font-family:'Great Vibes',cursive;font-size:clamp(44px,9vw,66px);color:var(--brown)}
+.tagline{font-size:10px;letter-spacing:3px;margin-top:5px;color:var(--gold)}
+nav{position:sticky;top:0;z-index:10;display:flex;justify-content:center;gap:25px;flex-wrap:wrap;padding:15px 8px;background:var(--cream);border-top:1px solid #eee4dc;border-bottom:1px solid #eee4dc}
+nav a{color:var(--brown);text-decoration:none;font-size:10px;letter-spacing:1px}
+.hero{margin:25px auto;width:92%;min-height:390px;background:linear-gradient(120deg,#e8d5d0,#f5eae2,#d8c4b3);display:flex;align-items:center;justify-content:center;text-align:center;padding:35px 20px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(34px,7vw,49px);font-weight:400;color:#5e4841}
+.hero p{margin:17px 0 25px;font-size:13px;letter-spacing:1px;line-height:1.9}
+.btn{display:inline-block;background:var(--brown);color:white;text-decoration:none;padding:14px 27px;font-size:10px;letter-spacing:2px}
+section{padding:45px 5%}
+.heading{text-align:center;font-family:'Playfair Display',serif;font-size:29px;font-weight:400;color:var(--brown)}
+.subheading{text-align:center;font-size:10px;color:#987e71;margin:9px 0 28px;letter-spacing:1.5px}
+.collections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.collection{min-height:145px;background:#eee3dc;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;text-decoration:none;color:var(--brown);padding:15px}
+.collection h3{font-family:'Playfair Display',serif;font-weight:400;font-size:19px}
+.collection p{font-size:9px;letter-spacing:1px;margin-top:8px}
+.collection:hover{background:#e8d8d0}
+.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.product{background:white;padding-bottom:18px;text-align:center;min-width:0}
+.gallery{display:flex;overflow-x:auto;gap:7px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.gallery img{flex:0 0 100%;width:100%;aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start;background:#eee6df}
+.product h3{font-family:'Playfair Display',serif;font-weight:400;font-size:16px;margin:13px 7px 6px}
+.price{font-size:13px;color:#927565;margin-bottom:6px}
+.product p{font-size:11px;color:#927565;line-height:1.8;padding:0 7px}
+.product-links{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:14px}
+.product-links a{display:inline-block;width:80%;max-width:180px;padding:10px 8px;border:1px solid var(--brown);color:var(--brown);text-decoration:none;font-size:10px;letter-spacing:1px}
+.product-links a.primary{background:var(--brown);color:white}
+.section-note{text-align:center;font-size:12px;color:#927565;line-height:1.8;margin-top:20px}
+.coming{background:#efe5df;padding:35px 20px;text-align:center;margin-top:20px}
+.coming h3{font-family:'Playfair Display',serif;font-weight:400;color:var(--brown);font-size:22px}
+.coming p{font-size:12px;color:#927565;margin-top:10px;line-height:1.8}
+.about{background:#efe3de;text-align:center;padding:45px 10%}
+.about p{font-size:13px;line-height:2;color:#725c53;margin-top:15px}
+footer{background:var(--brown);color:white;text-align:center;padding:35px 15px}
+footer .logo{color:white;font-size:42px}
+footer p{font-size:11px;margin:12px 0;line-height:2}
+footer a{color:white}
+@media(max-width:420px){
+  nav{gap:15px}
+  .products{gap:10px}
+  .product h3{font-size:14px}
+  .product-links a{width:90%}
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">A LITTLE ELEGANCE IN EVERY DETAIL ♡</div>
+
+<header id="home">
+  <div class="logo">The Nori Edit</div>
+  <div class="tagline">BEAUTY • CLOTHING • ACCESSORIES</div>
+</header>
+
+<nav>
+  <a href="#home">HOME</a>
+  <a href="#shop">SHOP</a>
+  <a href="#collections">COLLECTIONS</a>
+  <a href="#about">ABOUT</a>
+</nav>
+
+<div class="hero">
+  <div>
+    <h1>A Little Luxury,<br>Every Day.</h1>
+    <p>Thoughtfully selected fashion, beauty<br>and little luxuries.</p>
+    <a class="btn" href="#collections">EXPLORE COLLECTIONS</a>
+  </div>
+</div>
+
+<section id="collections">
+  <h2 class="heading">Shop by Collection</h2>
+  <p class="subheading">FIND YOUR NEXT FAVOURITE</p>
+
+  <div class="collections">
+    <a class="collection" href="#affordable">
+      <h3>Affordable Bags</h3>
+      <p>EVERYDAY FAVOURITES</p>
+    </a>
+    <a class="collection" href="#premium">
+      <h3>Premium Collection</h3>
+      <p>TIMELESS ELEGANCE</p>
+    </a>
+    <a class="collection" href="#clothing">
+      <h3>Clothing</h3>
+      <p>EFFORTLESS STYLE</p>
+    </a>
+    <a class="collection" href="#beauty">
+      <h3>Beauty & Accessories</h3>
+      <p>THE FINISHING TOUCH</p>
+    </a>
   </div>
 </section>
 
@@ -119,6 +233,7 @@ footer a{color:white}
   <h2 class="heading">The Latest Edit</h2>
   <p class="subheading">A LITTLE SOMETHING FOR EVERY YOU</p>
 
+  <!-- AFFORDABLE BAGS -->
   <section id="affordable" style="padding:15px 0 35px">
     <h2 class="heading">Affordable Bags</h2>
     <p class="subheading">BEAUTIFUL FINDS, EVERYDAY PRICES</p>
@@ -165,11 +280,14 @@ footer a{color:white}
     </div>
   </section>
 
+  <!-- PREMIUM COLLECTION -->
   <section id="premium" style="padding:25px 0 35px">
     <h2 class="heading">Premium Collection</h2>
     <p class="subheading">A TOUCH OF SOMETHING SPECIAL</p>
 
     <div class="products">
+
+      <!-- THE CELESTE BAG -->
       <div class="product">
         <div class="gallery">
           <img src="the-celeste-bag.jpg" alt="The Celeste Bag in White">
@@ -184,29 +302,8 @@ footer a{color:white}
           <a href="https://www.instagram.com/thenoriedit.pk/" target="_blank">ORDER NOW</a>
         </div>
       </div>
-    </div>
-  </section>
 
-
- <div class="product-card">
-    <div class="product-images">
-        <img src="1797772510848.jpg" alt="Geometric Muse Bag">
-        <img src="1797772511364.jpg" alt="Geometric Muse Bag">
-        <img src="1797772511498.jpg" alt="Geometric Muse Bag">
-    </div>
-
-    <h3>The Geometric Muse Bag</h3>
-    <p>
-        A statement handbag with a striking burgundy, ivory and
-        black geometric design. Featuring a structured silhouette,
-        elegant gold-tone hardware, decorative charm and a
-        detachable shoulder strap.
-    </p>
-    <span class="price">Rs. 2,499/-</span>
- </div>
-
- 
-    <div class="products">
+      <!-- THE GEOMETRIC MUSE BAG -->
       <div class="product">
         <div class="gallery">
           <img src="1797772510848.jpg" alt="The Geometric Muse Bag">
@@ -224,8 +321,11 @@ footer a{color:white}
           <a href="https://www.instagram.com/thenoriedit.pk/" target="_blank">ORDER NOW</a>
         </div>
       </div>
-    </div>
 
+    </div>
+  </section>
+
+  <!-- CLOTHING -->
   <section id="clothing" style="padding:25px 0">
     <div class="coming">
       <h3>Clothing</h3>
@@ -233,14 +333,17 @@ footer a{color:white}
     </div>
   </section>
 
+  <!-- BEAUTY & ACCESSORIES -->
   <section id="beauty" style="padding:15px 0">
     <div class="coming">
       <h3>Beauty & Accessories</h3>
       <p>Little luxuries and finishing touches.<br>New finds coming soon ♡</p>
     </div>
   </section>
+
 </section>
 
+<!-- ABOUT -->
 <div class="about" id="about">
   <h2 class="heading">A Note From Us</h2>
   <p>
@@ -251,6 +354,7 @@ footer a{color:white}
   </p>
 </div>
 
+<!-- FOOTER -->
 <footer>
   <div class="logo">The Nori Edit</div>
   <p>BEAUTY • CLOTHING • ACCESSORIES</p>
